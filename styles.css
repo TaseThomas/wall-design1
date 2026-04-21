@@ -1,0 +1,82 @@
+body{
+   
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 100vh;
+    background-color:rgb(255, 255, 254);
+    overflow: hidden;
+    
+}
+
+.pillar{
+    background-color: coral;
+    width: 300px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    
+    padding-top: 80px;
+}
+
+.topleft {
+    height: 100%;
+    width: 150px;
+    background-color: rgb(171, 171, 152);
+    border-radius: 0 150px 0 0;
+    display: flex;
+    flex-direction: column;
+    padding: 0px;
+}
+
+.topround{
+    height: 60%;
+    width: 150px;
+    background-color:bisque;
+    margin-top: 340px;
+    border-radius: 0 150px 0 0;
+}
+
+.upRight{
+    height: 400px;
+    width: 150px;
+    background-color: aliceblue;
+    position: absolute;
+    right: 0;
+    margin-top: 100px;
+    border-radius: 150px 0 0  0 ;
+   
+
+}
+
+.squareRight {
+    height: 130px;
+    width: 150px;
+    background-color: rgb(241, 85, 29);
+    position: absolute;
+    right: 0;
+    top: 60%;
+
+
+}
+
+.rectagleRight{
+    height: 200px;
+    width: 150px;
+    background-color: rgb(203, 216, 206);
+    position: absolute;
+    right: 0;
+    top: 74%;
+}
+
+.roundRectagleRight {
+    height: 150px;
+    width: 120px;
+    background-color: rgb(154, 135, 101);
+    position: absolute;
+    border-radius: 80px 0 0  0 ;
+    right: 0;
+    top: 79%;
+}
